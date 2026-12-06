@@ -114,7 +114,6 @@ adsafeprotected.com
 insightexpressai.com
 google-analytics.com
 analytics.google.com
-google.com
 adobe.io
 freshmarketer.com
 luckyorange.com
